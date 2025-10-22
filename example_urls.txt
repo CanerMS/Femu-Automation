@@ -1,0 +1,13 @@
+# Example URLs for batch downloading
+# Lines starting with # are treated as comments
+
+# IEEE Papers
+https://ieeexplore.ieee.org/document/8826541
+
+# arXiv Papers  
+https://arxiv.org/abs/2510.00090
+
+# Nature Papers
+https://www.nature.com/articles/s41598-025-18805-1
+
+# Add more URLs below (one per line)

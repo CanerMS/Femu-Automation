@@ -1,0 +1,1 @@
+# Auto Categorizer for text files using OpenAI's GPT-4 API

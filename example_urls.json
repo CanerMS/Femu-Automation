@@ -1,0 +1,16 @@
+{
+  "description": "Example batch download configuration",
+  "urls": [
+    "https://ieeexplore.ieee.org/document/8826541",
+    "https://arxiv.org/abs/2510.00090",
+    "https://www.nature.com/articles/s41598-025-18805-1",
+    "https://ieeexplore.ieee.org/document/11029428",
+    "https://ieeexplore.ieee.org/document/11030046",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6638264/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10007389/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8914636/",
+    "https://www.nature.com/articles/s41408-025-01330-9",
+    "https://www.nature.com/articles/s41586-025-09391-3",
+    "https://www.nature.com/articles/s41586-025-09570-2"
+  ]
+}
